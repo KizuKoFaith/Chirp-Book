@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.App.Forest"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">@color/forest_primary</item>
+        <item name="colorOnPrimary">@color/forest_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/forest_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/forest_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/forest_secondary</item>
+        <item name="colorOnSecondary">@color/forest_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/forest_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/forest_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/forest_tertiary</item>
+        <item name="colorOnTertiary">@color/forest_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/forest_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/forest_onTertiaryContainer</item>
+        <item name="colorError">@color/forest_error</item>
+        <item name="colorOnError">@color/forest_onError</item>
+        <item name="colorErrorContainer">@color/forest_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/forest_onErrorContainer</item>
+        <item name="android:colorBackground">@color/forest_background</item>
+        <item name="colorOnBackground">@color/forest_onBackground</item>
+        <item name="colorSurface">@color/forest_surface</item>
+        <item name="colorOnSurface">@color/forest_onSurface</item>
+        <item name="colorSurfaceVariant">@color/forest_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/forest_onSurfaceVariant</item>
+        <item name="colorSurfaceDim">@color/forest_surfaceDim</item>
+        <item name="colorSurfaceBright">@color/forest_surfaceBright</item>
+        <item name="colorSurfaceContainerLowest">@color/forest_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/forest_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/forest_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/forest_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/forest_surfaceContainerHighest</item>
+        <item name="colorOutline">@color/forest_outline</item>
+        <item name="colorOutlineVariant">@color/forest_outlineVariant</item>
+        <item name="colorTextPrimary">@color/forest_textPrimary</item>
+        <item name="colorTextSecondary">@color/forest_textSecondary</item>
+        <item name="colorBorder">@color/forest_border</item>
+        <item name="colorBorderSubtle">@color/forest_borderSubtle</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.App.CherryBlossom"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">@color/sakura_primary</item>
+        <item name="colorOnPrimary">@color/sakura_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/sakura_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/sakura_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/sakura_secondary</item>
+        <item name="colorOnSecondary">@color/sakura_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/sakura_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/sakura_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/sakura_tertiary</item>
+        <item name="colorOnTertiary">@color/sakura_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/sakura_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/sakura_onTertiaryContainer</item>
+        <item name="colorError">@color/sakura_error</item>
+        <item name="colorOnError">@color/sakura_onError</item>
+        <item name="colorErrorContainer">@color/sakura_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/sakura_onErrorContainer</item>
+        <item name="android:colorBackground">@color/sakura_background</item>
+        <item name="colorOnBackground">@color/sakura_onBackground</item>
+        <item name="colorSurface">@color/sakura_surface</item>
+        <item name="colorOnSurface">@color/sakura_onSurface</item>
+        <item name="colorSurfaceVariant">@color/sakura_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/sakura_onSurfaceVariant</item>
+        <item name="colorSurfaceDim">@color/sakura_surfaceDim</item>
+        <item name="colorSurfaceBright">@color/sakura_surfaceBright</item>
+        <item name="colorSurfaceContainerLowest">@color/sakura_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/sakura_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/sakura_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/sakura_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/sakura_surfaceContainerHighest</item>
+        <item name="colorOutline">@color/sakura_outline</item>
+        <item name="colorOutlineVariant">@color/sakura_outlineVariant</item>
+        <item name="colorTextPrimary">@color/sakura_textPrimary</item>
+        <item name="colorTextSecondary">@color/sakura_textSecondary</item>
+        <item name="colorBorder">@color/sakura_border</item>
+        <item name="colorBorderSubtle">@color/sakura_borderSubtle</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.App.Lavender"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">@color/lavender_primary</item>
+        <item name="colorOnPrimary">@color/lavender_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/lavender_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/lavender_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/lavender_secondary</item>
+        <item name="colorOnSecondary">@color/lavender_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/lavender_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/lavender_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/lavender_tertiary</item>
+        <item name="colorOnTertiary">@color/lavender_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/lavender_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/lavender_onTertiaryContainer</item>
+        <item name="colorError">@color/lavender_error</item>
+        <item name="colorOnError">@color/lavender_onError</item>
+        <item name="colorErrorContainer">@color/lavender_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/lavender_onErrorContainer</item>
+        <item name="android:colorBackground">@color/lavender_background</item>
+        <item name="colorOnBackground">@color/lavender_onBackground</item>
+        <item name="colorSurface">@color/lavender_surface</item>
+        <item name="colorOnSurface">@color/lavender_onSurface</item>
+        <item name="colorSurfaceVariant">@color/lavender_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/lavender_onSurfaceVariant</item>
+        <item name="colorSurfaceDim">@color/lavender_surfaceDim</item>
+        <item name="colorSurfaceBright">@color/lavender_surfaceBright</item>
+        <item name="colorSurfaceContainerLowest">@color/lavender_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/lavender_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/lavender_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/lavender_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/lavender_surfaceContainerHighest</item>
+        <item name="colorOutline">@color/lavender_outline</item>
+        <item name="colorOutlineVariant">@color/lavender_outlineVariant</item>
+        <item name="colorTextPrimary">@color/lavender_textPrimary</item>
+        <item name="colorTextSecondary">@color/lavender_textSecondary</item>
+        <item name="colorBorder">@color/lavender_border</item>
+        <item name="colorBorderSubtle">@color/lavender_borderSubtle</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.App.Sunset"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">@color/sunset_primary</item>
+        <item name="colorOnPrimary">@color/sunset_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/sunset_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/sunset_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/sunset_secondary</item>
+        <item name="colorOnSecondary">@color/sunset_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/sunset_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/sunset_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/sunset_tertiary</item>
+        <item name="colorOnTertiary">@color/sunset_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/sunset_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/sunset_onTertiaryContainer</item>
+        <item name="colorError">@color/sunset_error</item>
+        <item name="colorOnError">@color/sunset_onError</item>
+        <item name="colorErrorContainer">@color/sunset_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/sunset_onErrorContainer</item>
+        <item name="android:colorBackground">@color/sunset_background</item>
+        <item name="colorOnBackground">@color/sunset_onBackground</item>
+        <item name="colorSurface">@color/sunset_surface</item>
+        <item name="colorOnSurface">@color/sunset_onSurface</item>
+        <item name="colorSurfaceVariant">@color/sunset_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/sunset_onSurfaceVariant</item>
+        <item name="colorSurfaceDim">@color/sunset_surfaceDim</item>
+        <item name="colorSurfaceBright">@color/sunset_surfaceBright</item>
+        <item name="colorSurfaceContainerLowest">@color/sunset_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/sunset_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/sunset_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/sunset_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/sunset_surfaceContainerHighest</item>
+        <item name="colorOutline">@color/sunset_outline</item>
+        <item name="colorOutlineVariant">@color/sunset_outlineVariant</item>
+        <item name="colorTextPrimary">@color/sunset_textPrimary</item>
+        <item name="colorTextSecondary">@color/sunset_textSecondary</item>
+        <item name="colorBorder">@color/sunset_border</item>
+        <item name="colorBorderSubtle">@color/sunset_borderSubtle</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.App.Midnight"
+        parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">@color/midnight_primary</item>
+        <item name="colorOnPrimary">@color/midnight_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/midnight_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/midnight_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/midnight_secondary</item>
+        <item name="colorOnSecondary">@color/midnight_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/midnight_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/midnight_onSecondaryContainer</item>
+        <item name="colorTertiary">@color/midnight_tertiary</item>
+        <item name="colorOnTertiary">@color/midnight_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/midnight_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/midnight_onTertiaryContainer</item>
+        <item name="colorError">@color/midnight_error</item>
+        <item name="colorOnError">@color/midnight_onError</item>
+        <item name="colorErrorContainer">@color/midnight_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/midnight_onErrorContainer</item>
+        <item name="android:colorBackground">@color/midnight_background</item>
+        <item name="colorOnBackground">@color/midnight_onBackground</item>
+        <item name="colorSurface">@color/midnight_surface</item>
+        <item name="colorOnSurface">@color/midnight_onSurface</item>
+        <item name="colorSurfaceVariant">@color/midnight_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/midnight_onSurfaceVariant</item>
+        <item name="colorSurfaceDim">@color/midnight_surfaceDim</item>
+        <item name="colorSurfaceBright">@color/midnight_surfaceBright</item>
+        <item name="colorSurfaceContainerLowest">@color/midnight_surfaceContainerLowest</item>
+        <item name="colorSurfaceContainerLow">@color/midnight_surfaceContainerLow</item>
+        <item name="colorSurfaceContainer">@color/midnight_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/midnight_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/midnight_surfaceContainerHighest</item>
+        <item name="colorOutline">@color/midnight_outline</item>
+        <item name="colorOutlineVariant">@color/midnight_outlineVariant</item>
+        <item name="colorTextPrimary">@color/midnight_textPrimary</item>
+        <item name="colorTextSecondary">@color/midnight_textSecondary</item>
+        <item name="colorBorder">@color/midnight_border</item>
+        <item name="colorBorderSubtle">@color/midnight_borderSubtle</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+</resources>
